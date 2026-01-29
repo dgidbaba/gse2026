@@ -38,7 +38,6 @@ onlineToggle.addEventListener("change", function () {
   }
 });
 
-/* Demo buttons */
 completeBtn.addEventListener("click", function () {
   alert("Delivery Completed!");
 });
